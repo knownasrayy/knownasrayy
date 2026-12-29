@@ -6,10 +6,10 @@
 <p><sub>RECRUITER SIGNAL BRIEF · knownasrayy</sub></p>
 <h1>Rayhan Agnan Kusuma</h1>
 <h2>Applied AI · Full-Stack · Application Security</h2>
-<p>Information Technology undergraduate at ITS (GPA 3.52/4.00) building Edge-AI, WCAG-accessible web, agentic manufacturing, spatial WebGIS, and E2EE systems.</p>
+<p>Information Technology undergraduate at ITS building Edge-AI, WCAG-accessible web, agentic manufacturing, spatial WebGIS, and E2EE systems.</p>
 <p><strong>● 1st CYBERHACK 2026 · 3rd COMPFEST 18 UI · Finalist STACK GDGoC ITB &amp; SENO Hackathon</strong></p>
 <p><sub>Building at Institut Teknologi Sepuluh Nopember · Open to Internships</sub></p>
-<p><a href="https://www.linkedin.com/in/rayhanagnankusuma/">LinkedIn</a> · <a href="https://github.com/knownasrayy">GitHub</a> · <a href="https://medium.com/@rayhanagnan">Medium</a> · <a href="mailto:rayhanagnankusuma@gmail.com">Email</a></p>
+<p><a href="https://www.linkedin.com/in/rayhanagnankusuma/">LinkedIn</a> · <a href="https://www.instagram.com/rayhan_a.k/">Instagram</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/105399909?u=bdc6fa7aef50f476f6e93d8751ad3562f40bd3da&amp;v=4" width="180" alt="Rayhan Agnan Kusuma GitHub avatar" />
@@ -117,9 +117,7 @@
 
 <table width="100%">
 <tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to Software Engineering, Applied AI, Full-Stack, and Security/Cloud internships. Also writing on <a href="https://medium.com/@rayhanagnan">Medium</a> and contributing to Abmas DTI ITS 2026.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://www.linkedin.com/in/rayhanagnankusuma/">LinkedIn</a> · <a href="https://medium.com/@rayhanagnan">Medium</a> · <a href="mailto:rayhanagnankusuma@gmail.com">Email</a></td>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to Software Engineering, Applied AI, Full-Stack, and Security/Cloud internships. Contributing to Abmas DTI ITS 2026 and sharing builds in public.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://www.linkedin.com/in/rayhanagnankusuma/">LinkedIn</a> · <a href="https://www.instagram.com/rayhan_a.k/">Instagram</a></td>
 </tr>
 </table>
-
-<p align="center"><sub>Rayhan Agnan Kusuma · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=knownasrayy">GitSkins</a></sub></p>
