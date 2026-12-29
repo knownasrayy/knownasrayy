@@ -1,77 +1,120 @@
 <div align="center">
 
-# Rayhan Agnan Kusuma
-
-**Applied AI | Full-Stack Web Engineering | Application Security**
-
-Information Technology Undergraduate at **Institut Teknologi Sepuluh Nopember (ITS)** (Class of 2024, GPA 3.52/4.00)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rayhanagnankusuma-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rayhanagnankusuma/)
-[![Email](https://img.shields.io/badge/Email-rayhanagnankusuma%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rayhanagnankusuma@gmail.com)
-[![Medium](https://img.shields.io/badge/Medium-%40rayhanagnan-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@rayhanagnan)
-
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · knownasrayy</sub></p>
+<h1>Rayhan Agnan Kusuma</h1>
+<h2>Applied AI · Full-Stack · Application Security</h2>
+<p>Information Technology undergraduate at ITS (GPA 3.52/4.00) building Edge-AI, WCAG-accessible web, agentic manufacturing, and E2EE systems.</p>
+<p><strong>● 1st CYBERHACK 2026 · 3rd COMPFEST 18 UI · Finalist STACK GDGoC ITB &amp; SENO Hackathon</strong></p>
+<p><sub>Building at Institut Teknologi Sepuluh Nopember · Open to Internships</sub></p>
+<p><a href="https://www.linkedin.com/in/rayhanagnankusuma/">LinkedIn</a> · <a href="https://github.com/knownasrayy">GitHub</a> · <a href="https://medium.com/@rayhanagnan">Medium</a> · <a href="mailto:rayhanagnankusuma@gmail.com">Email</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/105399909?u=bdc6fa7aef50f476f6e93d8751ad3562f40bd3da&amp;v=4" width="180" alt="Rayhan Agnan Kusuma GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
----
+<h2>What teams can evaluate quickly</h2>
 
-### About
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Applied AI · Full-Stack Web · Application Security · Python · TypeScript · Next.js</p></td>
+<td width="33%" valign="top"><h3>Hackathon track record</h3><p>1st CYBERHACK 2026 · 3rd COMPFEST 18 UI · Top 10 STACK GDGoC ITB · Finalist SENO Hackathon</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>72+ repositories · Featured on its.ac.id · Abmas DTI ITS 2026 · Medium writer</p></td>
+</tr>
+</table>
 
-I build production-minded software across **Applied AI**, **Full-Stack Web Engineering**, and **Application Security**. My recent work spans national hackathon-winning Edge-AI manufacturing systems, WCAG 2.2 AA accessible STEM platforms, autonomous agentic QC pipelines, from-scratch Elliptic Curve Cryptography (ECC) protocols, and Big Data lakehouses.
+<p><sub>Ini Lho ITS! 2026 Head of Branding &amp; Marketing (10.9M+ views) · AWS Academy Cloud Foundations · Telkom DigiUp Junior Network Administrator.</sub></p>
 
-- **National Hackathon Winner:** 1st Place **CYBERHACK 2026** (`AromeOS`) | 3rd Place **COMPFEST 18 UI** (`NusaQC`)
-- **National Finalist:** Top 10 Finalist **STACK 2026 by GDGoC ITB** (`EqualDoc`) | Finalist **SENO Hackathon 2026** (`SIGAP`)
-- **Open to Internships:** Software Engineering, Full-Stack, Applied AI, and Security/Cloud roles
+<h2>Proof at a glance</h2>
 
----
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>1st</strong><br /><sub>CYBERHACK 2026</sub></td>
+<td width="25%" align="center"><strong>3rd</strong><br /><sub>COMPFEST 18 UI</sub></td>
+<td width="25%" align="center"><strong>Top 10</strong><br /><sub>STACK GDGoC ITB</sub></td>
+<td width="25%" align="center"><strong>72+</strong><br /><sub>Public Repos</sub></td>
+</tr>
+</table>
 
-### Featured Hackathon & Applied AI Work
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=knownasrayy"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=knownasrayy&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F105399909%3Fu%3Dbdc6fa7aef50f476f6e93d8751ad3562f40bd3da%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=knownasrayy&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F105399909%3Fu%3Dbdc6fa7aef50f476f6e93d8751ad3562f40bd3da%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Rayhan Agnan Kusuma GitHub proof metrics" />
+</picture></a>
+</p>
 
-| Project | Recognition & Role | Highlights | Tech Stack | Links |
-| :--- | :--- | :--- | :--- | :--- |
-| **AromeOS** | **1st Place, CYBERHACK 2026** | Unified 5-role RBAC manufacturing intelligence platform for PT Indo Aneka Atsiri featuring AWS Bedrock AI form-fill & chat-with-data, ONNX visual raw-material QC, Delta-E colorimetry, and 2D cold-chain/hazmat warehouse mapping. | Next.js, Mantine UI, Supabase, ONNX Runtime, AWS Bedrock | Featured on `its.ac.id` |
-| **NusaQC** | **3rd Place, COMPFEST 18 UI** (AI Innovation Challenge) | Automated defect-detection, quality grading, and export traceability pipeline with an intuitive operator inspection dashboard. | Python, OpenCV, FastAPI, React | National Podium |
-| **EqualDoc** | **Top 10 Finalist, STACK 2026 GDGoC ITB** (`Full-Stack & Assistive UI Engineer`) | Collaborative STEM remediation platform turning `.pptx`/`.pdf` decks into WCAG 2.2 AA HTML5 + native MathML pages with Temml validation, side-by-side human review, and Supabase RLS. | Next.js, Radix UI, Temml MathML, Supabase RLS, FastAPI | [Repo](https://github.com/4-IT-Company/equaldoc) · [Live](https://equaldoc.vercel.app) |
-| **SIGAP** | **Finalist, SENO Hackathon 2026** (SOKRATES x BINUS) | 5-stage closed-loop autonomous manufacturing QC (`SCAN -> REASONING -> STORE -> DISPATCH -> HISTORY`) using two-stage YOLOv8-nano ONNX (`17.2 MB`, Raspberry Pi 4 CPU-only, `99.72%` Top-1 accuracy, `100%` defect catch recall on 715 test images), AWS Bedrock Nova Lite, and SAP S/4HANA OData v4 (`QM/MM/PP`). | Next.js 15, React 19, Prisma, YOLOv8 ONNX, AWS Bedrock, SAP OData v4 | [Live](https://main.dsjuc7fhaopci.amplifyapp.com/) |
-| **AegisPath** | Independent Security Architecture (`2026`) | 3-layer deterministic security framework protecting autonomous AI agent digital wallets with strict AuthN/AuthZ separation, OWASP session security, and real-time JWT blacklisting/revocation. | TypeScript, Node.js, AuthN/AuthZ, OWASP, JWT | Architecture Showcase |
+<h2>Selected work</h2>
 
----
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=knownasrayy&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F105399909%3Fu%3Dbdc6fa7aef50f476f6e93d8751ad3562f40bd3da%26v%3D4&repos=knownasrayy%2FSANTAP---FP-PEMMOB%2Cknownasrayy%2FFinal-Project-Kriptografi%2Cknownasrayy%2FProject-Wazuh-SOC-MIKS%2Cknownasrayy%2Fbnm-website&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=knownasrayy&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F105399909%3Fu%3Dbdc6fa7aef50f476f6e93d8751ad3562f40bd3da%26v%3D4&repos=knownasrayy%2FSANTAP---FP-PEMMOB%2Cknownasrayy%2FFinal-Project-Kriptografi%2Cknownasrayy%2FProject-Wazuh-SOC-MIKS%2Cknownasrayy%2Fbnm-website&v=recruiter-projects-1&mode=dark" width="100%" alt="Rayhan Agnan Kusuma selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/4-IT-Company/equaldoc">EqualDoc (STACK 2026 GDGoC ITB)</a></h3>
+<p><strong>Top 10 Finalist</strong> · Full-Stack &amp; Assistive UI Engineer. Built the Next.js App Router + WCAG 2.2 AA Radix UI app, Temml MathML validation layer, review workspace, accessible HTML5 + MathML reader, and Supabase Auth/RLS.</p>
+<p><sub>TypeScript · Next.js · Radix UI · Supabase RLS</sub></p>
+<p><a href="https://equaldoc.vercel.app">Live demo →</a> · <a href="https://github.com/4-IT-Company/equaldoc">Read repository →</a></p>
+</td>
+</tr>
+</table>
 
-### Selected Public Repositories
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>AromeOS (1st, CYBERHACK 2026)</h3><p>5-role RBAC manufacturing intelligence for PT Indo Aneka Atsiri with AWS Bedrock AI form-fill &amp; chat-with-data, ONNX visual QC, Delta-E colorimetry, and 2D cold-chain/hazmat warehouse mapping.</p><p><sub>Next.js · Mantine UI · Supabase · ONNX · AWS Bedrock</sub></p></td>
+<td width="33%" valign="top"><h3>NusaQC (3rd, COMPFEST 18 UI)</h3><p>Automated defect-detection and quality assurance pipeline powered by Computer Vision and FastAPI with an intuitive operator inspection dashboard.</p><p><sub>Python · OpenCV · FastAPI · React</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://main.dsjuc7fhaopci.amplifyapp.com/">SIGAP (Finalist, SENO Hackathon)</a></h3><p>5-stage closed-loop agentic QC using two-stage YOLOv8-nano ONNX (17.2 MB, 99.72% Top-1, 100% defect recall on Raspberry Pi 4), AWS Bedrock Nova Lite, and SAP S/4HANA OData v4.</p><p><sub>Next.js 15 · Prisma · YOLOv8 ONNX · AWS Bedrock</sub></p></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/knownasrayy/SANTAP---FP-PEMMOB">SANTAP (Featured on its.ac.id)</a></h3><p>Context-aware AI culinary Android app. Led AI engine combining Gemini/Groq LLM intent parsing with an offline fallback scorer across 36 seeded Surabaya POIs.</p><p><sub>Java 11 · Android · Room DB · Gemini/Groq LLM</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/knownasrayy/Final-Project-Kriptografi">EllipGuard (E2EE ECC Lab)</a></h3><p>E2EE chat &amp; file transfer with a from-scratch Python prime-field ECC engine (ECDH, ECDSA + RFC 6979), Authenticated ECDHE + AES-256-GCM, and NIST P-256 vs. RSA-3072 benchmarks.</p><p><sub>Python · ECC · ECDHE · AES-256-GCM · OpenSSL</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/knownasrayy/SmartBudget-Platform-Lakehouse-untuk-Deteksi-Anomali-Transparansi-APBD-Kota-Berbasis-Big-Data">SmartBudget</a> &amp; <a href="https://github.com/knownasrayy/Project-Wazuh-SOC-MIKS">Wazuh SOC</a></h3><p>Apache Spark 3.5 + Delta Lake 3.2 APBD anomaly detection lakehouse, plus Microsoft Azure Wazuh SIEM SOC with PowerShell provisioning and TCP SYN Flood DDoS detection.</p><p><sub>Spark · Delta Lake · FastAPI · Wazuh SIEM · Azure</sub></p></td>
+</tr>
+</table>
 
-| Repository | Domain | What It Does | Stack |
-| :--- | :--- | :--- | :--- |
-| [**SANTAP**](https://github.com/knownasrayy/SANTAP---FP-PEMMOB) | Mobile & Applied AI *(Featured on `its.ac.id`)* | Context-aware culinary Android app recommending dining spots by mood, weather, time, and location. Led AI engine combining Gemini/Groq LLM intent parsing with a deterministic offline fallback scorer over 36 seeded Surabaya POIs. | Java 11 (Android), Room DB, Retrofit, LiveData, Gemini/Groq |
-| [**EllipGuard**](https://github.com/knownasrayy/Final-Project-Kriptografi) | Applied Cryptography & Security | Interactive E2EE chat & secure file transfer with a from-scratch Python prime-field ECC engine (`ECDH`, `ECDSA + RFC 6979`, cross-verified against OpenSSL), Authenticated ECDHE + HKDF-SHA256 + AES-256-GCM, Live ECC Inspector, attack lab, and NIST P-256 vs. RSA-3072 benchmark. | Python, ECC, ECDHE, AES-256-GCM, OpenSSL |
-| [**SmartBudget**](https://github.com/knownasrayy/SmartBudget-Platform-Lakehouse-untuk-Deteksi-Anomali-Transparansi-APBD-Kota-Berbasis-Big-Data) | Big Data & ML | End-to-end Data Lakehouse integrating Apache Spark, Delta Lake, Scikit-Learn, and NLP to detect municipal APBD budget anomalies and support fiscal transparency. | Python, Apache Spark 3.5, Delta Lake 3.2, FastAPI, Scikit-Learn |
-| [**Wazuh SIEM & Azure SOC**](https://github.com/knownasrayy/Project-Wazuh-SOC-MIKS) | Cloud Security / SOC | Centralized Wazuh SIEM deployment on Microsoft Azure with automated PowerShell VM/VNet/NSG provisioning, TCP SYN Flood DDoS simulation, custom rulesets, and log-density optimization. | Wazuh SIEM, Microsoft Azure, PowerShell |
-| [**BnM-ILITS-Flow**](https://github.com/knownasrayy/bnm-website) | Distributed Systems | Real-time creative request management system using gRPC and a WebSocket gateway modeled after Ini Lho ITS! 2026 Branding & Marketing workflows. | gRPC, WebSocket, Node.js, React, TypeScript |
-| [**HybridLab 3D & Cloud Scheduling**](https://github.com/knownasrayy/SOKA-Hybrid-Task-Scheduling-Hybrid-HEFT-GA-Hybrid-SFLA-GA-) | Cloud Optimization & WebGL | Hybrid metaheuristic Cloud VM task schedulers (`HEFT-GA`, `SFLA-GA`, `WCA`, `CloudSim`) paired with an interactive WebGL 3D presentation lab ([Core Contest Repo](https://github.com/knownasrayy/FP-SOKA-KEL6)). | Python, CloudSim, Three.js, React 19, TypeScript |
+<h2>Technical toolkit</h2>
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=knownasrayy&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F105399909%3Fu%3Dbdc6fa7aef50f476f6e93d8751ad3562f40bd3da%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=knownasrayy&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F105399909%3Fu%3Dbdc6fa7aef50f476f6e93d8751ad3562f40bd3da%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Rayhan Agnan Kusuma technology stack" />
+</picture>
+</p>
 
-### Technical Toolkit
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Full-Stack</strong><br /><sub>Next.js · React 19 · FastAPI · Supabase</sub></td>
+<td width="20%" align="center"><strong>Applied AI</strong><br /><sub>YOLOv8 · ONNX · OpenCV · AWS Bedrock</sub></td>
+<td width="20%" align="center"><strong>Security</strong><br /><sub>ECC/E2EE · OWASP · JWT · Wazuh SIEM</sub></td>
+<td width="20%" align="center"><strong>Data &amp; Cloud</strong><br /><sub>Spark · Delta Lake · Azure · AWS · Docker</sub></td>
+<td width="20%" align="center"><strong>Mobile &amp; Systems</strong><br /><sub>Java 11 Android · gRPC · WebSocket</sub></td>
+</tr>
+</table>
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | Python, TypeScript, JavaScript, Java (Android), C/C++, SQL, Bash, PowerShell |
-| **Frontend & Full-Stack** | React 19, Next.js, TailwindCSS, Radix UI (WCAG 2.2 AA), Mantine UI, Three.js, Node.js, FastAPI, Flask, Prisma, Supabase (Auth/RLS), gRPC, WebSocket |
-| **AI, ML & Big Data** | YOLOv8, ONNX Runtime (Edge AI), OpenCV, AWS Bedrock (Nova Lite), LLM Orchestration (Gemini, Groq), Apache Spark, Delta Lake, Kafka, Scikit-Learn, NLP |
-| **Security & Cloud** | AuthN/AuthZ, OWASP Session Security, JWT Rotation/Revocation, Applied Cryptography (ECC/ECDHE/AES-GCM), Wazuh SIEM, Microsoft Azure, AWS (RDS/S3/Amplify), Docker, Nginx, PostgreSQL, MongoDB, Linux, Git |
+<h2>Consistency signal</h2>
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=knownasrayy&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F105399909%3Fu%3Dbdc6fa7aef50f476f6e93d8751ad3562f40bd3da%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=knownasrayy&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F105399909%3Fu%3Dbdc6fa7aef50f476f6e93d8751ad3562f40bd3da%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Rayhan Agnan Kusuma contribution activity" />
+</picture>
+</p>
 
-### Leadership, Community, Writing & Certifications
+<hr />
 
-- **Ini Lho ITS! 2026 - Head of Branding & Marketing Division** (`Oct 2025 - Mar 2026`): Led 4 subdivisions (Media Production, Creative Design, Marketing Strategist, Content Conceptor) and drove data-backed campaigns exceeding benchmarks of `10.9M+` views and `16K+` follower growth.
-- **Community Service (Abmas DTI ITS 2026):** Built a digital product catalog website empowering local durian farmers in Sumberagung, Ngantang, Malang Regency (published by DRPM ITS).
-- **Technical Writing:** [*"DevOps di Tahun 2025: Bukan Sekadar Tools, Tapi Mesin Pendorong Bisnis Digital"*](https://medium.com/@rayhanagnan) on Medium (`Oct 2025`).
-- **Certifications:** AWS Academy Graduate - AWS Academy Cloud Foundations (`2023`) | Telkom DigiUp Junior Network Administrator (`2023`).
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to Software Engineering, Applied AI, Full-Stack, and Security/Cloud internships. Also writing on <a href="https://medium.com/@rayhanagnan">Medium</a> and contributing to Abmas DTI ITS 2026.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://www.linkedin.com/in/rayhanagnankusuma/">LinkedIn</a> · <a href="https://medium.com/@rayhanagnan">Medium</a> · <a href="mailto:rayhanagnankusuma@gmail.com">Email</a></td>
+</tr>
+</table>
 
----
-
-<div align="center">
-
-Open to internships, engineering collaborations, and ambitious product builds.  
-Reach out via [LinkedIn](https://www.linkedin.com/in/rayhanagnankusuma/) or [Email](mailto:rayhanagnankusuma@gmail.com).
-
-</div>
+<p align="center"><sub>Rayhan Agnan Kusuma · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=knownasrayy">GitSkins</a></sub></p>
